@@ -1,22 +1,17 @@
 # Duvan Verdun
 
-Software builder with focus on products.
+Software developer and product builder.
 
-I build tools that help people execute, improve, and stay consistent.
+I build products end to end, from product decisions and UI to frontend, backend, databases, debugging, and deployment.
 
-## Current Focus
-- Product Engineering
-- Python & TypeScript
+## ExecutionOS
+
+A deep work consistency tracker built to help people execute on their plans and make consistency visible.
+
+**[Live app](https://executionos-mvp.netlify.app/) · [Repository](https://github.com/DuvanVerdun/executionos) · [Portfolio](https://duvanverdun.netlify.app/)**
+
+## What I'm focused on
+
+- Product engineering
 - Building and shipping real products
-- ExecutionOS
-
-## Projects
-### ExecutionOS
-A personal execution system designed to help users focus, track deep work, and build consistency.
-
-## Philosophy
-Build -> Learn -> Iterate -> Ship
-
-Focus on outcomes over tools.
-Learn by building.
-Consistency compounds.
+- Learning through real problems and feedback
