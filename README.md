@@ -2,9 +2,9 @@
 
 **Product Engineer.** I build products end to end: from the problem and the UI to the backend, database, and deployment.
 
-📍 Paraguay · 🟢 Open to work
+🟢 Open to work
 
-📄 **CV:** [English](./cv/Duvan-Verdun-CV-EN.pdf) · [Español](./cv/Duvan-Verdun-CV-ES.pdf) · [LinkedIn](https://www.linkedin.com/in/duván-verdún-17179439a/) · [Email](mailto:duvanverdun@gmail.com)
+[CV in English](./cv/Duvan-Verdun-CV-EN.pdf) · [CV en Español](./cv/Duvan-Verdun-CV-ES.pdf) · [LinkedIn](https://www.linkedin.com/in/duván-verdún-17179439a/)
 
 ---
 
