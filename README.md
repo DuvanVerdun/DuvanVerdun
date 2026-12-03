@@ -4,7 +4,7 @@
 
 📍 Paraguay · 🟢 Open to work
 
-[📄 CV (English)](./cv/Duvan-Verdun-CV-EN.pdf) · [📄 CV (Español)](./cv/Duvan-Verdun-CV-ES.pdf) · [LinkedIn](https://www.linkedin.com/in/duván-verdún-17179439a/) · [Email](mailto:duvanverdun@gmail.com)
+📄 **CV:** [English](./cv/Duvan-Verdun-CV-EN.pdf) · [Español](./cv/Duvan-Verdun-CV-ES.pdf) · [LinkedIn](https://www.linkedin.com/in/duván-verdún-17179439a/) · [Email](mailto:duvanverdun@gmail.com)
 
 ---
 
@@ -12,9 +12,9 @@
 
 ### ExecutionOS: a deep work consistency tracker
 
-<img src="./assets/dashboard-with-streak.png" alt="ExecutionOS dashboard" width="720">
+![ExecutionOS dashboard](./assets/dashboard.png)
 
-I built it to solve my own problem: following plans I had already made. **Plan → Focus → Review → Dashboard.**
+I built it to solve my own problem: following plans I had already made. **Plan → Focus → Review → Dashboard → Repeat.**
 
 - Focus timer, session reviews, trends, streaks, and a consistency calendar
 - Co-DeepWork Rooms and friends: work together and see each other's streaks
@@ -30,4 +30,4 @@ I built it to solve my own problem: following plans I had already made. **Plan �
 **Quality & deploy**<br>
 ![pytest](https://img.shields.io/badge/pytest-2b3137?style=flat-square&logo=pytest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-2b3137?style=flat-square&logo=vitest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2b3137?style=flat-square&logo=githubactions&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-2b3137?style=flat-square&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/Render-2b3137?style=flat-square&logo=render&logoColor=white)
 
-**[Live app](https://executionos-mvp.netlify.app/) · [Code](https://github.com/DuvanVerdun/executionos)**
+**[Live app](https://executionos-mvp.netlify.app/) · [Code](https://github.com/DuvanVerdun/executionos) · [Mobile demo](./assets/executionos-mobile-demo.mp4)**
