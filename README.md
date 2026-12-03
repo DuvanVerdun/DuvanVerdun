@@ -6,8 +6,6 @@
 
 [CV in English](./cv/Duvan-Verdun-CV-EN.pdf) · [CV en Español](./cv/Duvan-Verdun-CV-ES.pdf) · [LinkedIn](https://www.linkedin.com/in/duván-verdún-17179439a/)
 
----
-
 ## Projects
 
 ### ExecutionOS: a deep work consistency tracker
